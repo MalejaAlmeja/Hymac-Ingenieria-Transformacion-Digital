@@ -1,4 +1,4 @@
-# Hymac Digital Transformation – Odoo
+# Hymac Ingeniería: Transformación Digital con Odoo
 
 Repositorio de documentación, configuración y seguimiento del proyecto de transformación digital de **Hymac Ingeniería S.A.S.** usando Odoo.
 
